@@ -10,3 +10,16 @@
 + 对于**公式、表和图片的题注和引用**，我是采用引用中“插入题注”的功能，在应用题注时采用的是“交叉引用”的功能，这样的好处是你再也不需要来回的计算表x.x或者图x.x了，也不需要因为删除一张图片而对每张图片的编号大动干戈。
 
 + 最头疼的**参考文献**，我是采用NoteExpress插件做参考文献的插入的，它的用法稍微有一点点麻烦，但是当你学会了后引用参考文献绝对是so easy！绝对是终极精华总结，说不定你会爱上他呢，文中有详细介绍啦。
+
+## Codex Skill：论文与课程报告 Word 完稿
+
+仓库中的 [`codex-skill/artifact-template-academic-word`](codex-skill/artifact-template-academic-word/) 是一个可选的 Codex Skill，可根据题目、材料与参考文献生成完整 Word，也可将已有文稿重新排版。它不会改变本仓库原有 Word 模板的使用方式。
+
+- 不限华中科技大学：默认生成不带固定校名的通用课程报告，也支持用户提供其他学校或课程的封面模板。
+- 封面可选：通用封面、自定义学校/课程封面，或明确选择华科论文封面。
+- 使用 Word 原生样式、标题编号、目录字段、题注、交叉引用、公式和分节页码；目录只包含一级、二级标题。
+- 公开包已清除示例正文、个人信息、NoteExpress 数据和 Visio/OLE 对象。
+
+[中文说明与安装方法](codex-skill/README.md) · [English documentation](codex-skill/README_EN.md)
+
+独立维护与发布版本：[dongtingshuo/academic-word-codex-skill](https://github.com/dongtingshuo/academic-word-codex-skill)
