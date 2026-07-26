@@ -18,6 +18,23 @@
 - 通用课程报告默认不带校名；只有明确选择 `hust_thesis` 时才使用华科论文前置结构。
 - 最终验证会检查样式、编号、引用、题注、页码、表头、脚注/尾注部件、占位符、修订痕迹和不可移植对象。
 
+## 工作流
+
+```mermaid
+flowchart LR
+    A["用户材料<br/>题目、正文、数据、来源"] --> B{"选择模式"}
+    B -->|draft| C["依据已提供证据起草"]
+    B -->|format| D["保留原稿内容与媒体"]
+    C --> E["构建结构化 DOCX"]
+    D --> E
+    E --> F["OpenXML 结构验证"]
+    F --> G["Word 字段刷新"]
+    G --> H["逐页渲染与视觉检查"]
+    H --> I["可提交的最终 DOCX"]
+```
+
+任何结构错误都会阻止交付；实验数据、作者信息、DOI 和参考文献只能来自用户材料或已核验来源。
+
 ## 生成效果
 
 以下页面来自同一份端到端验收报告，是 Skill 实际生成、通过结构验证，并由 Microsoft Word 原生导出的 Word 成品，不是设计示意图。
@@ -102,6 +119,6 @@ Microsoft Word 是最终字段刷新与提交检查的优先环境；LibreOffice
 
 ## 隐私、来源与许可
 
-公开仓库不包含原始 72 页示例论文、QQ、NoteExpress 数据或 Visio/OLE 对象。`style-authority.dotx` 只保留生成所需的样式和设置。
+公开的 Skill 包不包含原始 72 页示例论文、QQ、NoteExpress 数据或 Visio/OLE 对象。`style-authority.dotx` 只保留生成所需的样式和设置；这一说明仅针对 `codex-skill/`，不改变上游仓库既有文件。
 
 格式来源为本仓库原作者提供的华科硕士论文 Word 模板。`codex-skill/` 中的 [LICENSE-CODE.md](LICENSE-CODE.md) 仅覆盖新增的原创代码、配置和文档，不覆盖净化模板及其衍生母版，也不改变本仓库既有内容的许可状态。详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。该 2016 模板不是对华中科技大学现行官方要求的声明，提交前应以最新院系规定为准。
