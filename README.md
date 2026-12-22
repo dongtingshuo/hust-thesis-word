@@ -1,12 +1,23 @@
-# hust-thesis-word
-华科硕士论文word模板
+# HUST Thesis Word Template / 华中科技大学硕士论文 Word 模板
 
-这是一个华科硕士论文模板，也是一个华科毕业狗的论文写作经验总结。我编写此模板的目的是希望这个模板能够给以后毕业的学弟学妹们在论文写作方面提供一点点帮助。第一次写这么重要的文档也是战战兢兢，如果有疑问，欢迎联系QQ：461453258。
+本仓库是 [liuweifly/hust-thesis-word](https://github.com/liuweifly/hust-thesis-word) 的 fork，保留上游作者制作的华科硕士论文 Word 模板和写作经验。本仓库并非华中科技大学官方模板；原格式来自历史资料，提交前请以最新学校、院系要求为准。
 
-具体格式上，我在参考《华中科技大学博士、硕士学位论文撰写规定》的基础上，还参考了历年的Word论文模板和Latex论文模板的格式。
+This repository is a fork of [liuweifly/hust-thesis-word](https://github.com/liuweifly/hust-thesis-word), preserving the upstream author's Word thesis template and writing guidance. It is not an official or current university template.
 
-+ 在章节的**标题和正文的格式**上，我把所有文中出现的内容都分门别类编辑成了应用样式，也就是说小伙伴们不需要在纠结调节字、居中等等问题，直接根据不同的内容刷应用样式就可以了。
+## 模板 / Template
 
-+ 对于**公式、表和图片的题注和引用**，我是采用引用中“插入题注”的功能，在应用题注时采用的是“交叉引用”的功能，这样的好处是你再也不需要来回的计算表x.x或者图x.x了，也不需要因为删除一张图片而对每张图片的编号大动干戈。
+- [hust-thesis.docx](hust-thesis.docx)：原 Word 模板，包含正文和标题样式、题注与交叉引用等示例。
+- [hust-thesis.nes](hust-thesis.nes)：原 NoteExpress 参考文献相关文件。
+- 原作者的完整说明与使用经验见[上游 README](https://github.com/liuweifly/hust-thesis-word)。
 
-+ 最头疼的**参考文献**，我是采用NoteExpress插件做参考文献的插入的，它的用法稍微有一点点麻烦，但是当你学会了后引用参考文献绝对是so easy！绝对是终极精华总结，说不定你会爱上他呢，文中有详细介绍啦。
+## 可选 Codex Skill / Optional Codex skill
+
+默认分支 `master` 保留原模板。后续开发的学术 Word 完稿 Skill 位于独立的 [`feat/add-academic-word-codex-skill` 分支](https://github.com/dongtingshuo/hust-thesis-word/tree/feat/add-academic-word-codex-skill/codex-skill)，并在 [academic-word-codex-skill](https://github.com/dongtingshuo/academic-word-codex-skill) 中独立维护。
+
+The default `master` branch does not include the optional Skill. Use the linked feature branch or independent repository for its documentation, installation and updates. Using the Skill does not require attending HUST.
+
+## 来源与许可 / Attribution and licensing
+
+上游模板、原始说明及相关文件归其原作者。上游仓库没有明确的开源许可证；fork 本身不意味着取得重新授权。独立 Skill 的许可与第三方材料说明以其仓库为准。
+
+The upstream materials retain their original provenance; this fork does not relicense them. See the independent Skill repository for its own license and third-party notices.
