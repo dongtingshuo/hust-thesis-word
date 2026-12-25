@@ -6,6 +6,12 @@
 [![Template DOCX](https://img.shields.io/badge/Template-DOCX-185ABD)](hust-thesis.docx)
 [![Source upstream fork](https://img.shields.io/badge/Source-upstream%20fork-666666)](https://github.com/liuweifly/hust-thesis-word)
 
+[![Bibliography](https://img.shields.io/badge/Bibliography-NoteExpress-334155?style=flat)](hust-thesis.nes)
+[![Validation](https://img.shields.io/badge/Validation-ZIP%20%2F%20XML-334155?style=flat)](.github/workflows/validate-template.yml)
+![Status](https://img.shields.io/badge/Status-Unofficial%20template-64748b?style=flat)
+![License](https://img.shields.io/badge/License-Not%20specified%20upstream-8a6d3b?style=flat)
+[![Codex Skill](https://img.shields.io/badge/Codex%20Skill-Separate%20project-334155?style=flat)](https://github.com/dongtingshuo/academic-word-codex-skill)
+
 The [validation workflow](.github/workflows/validate-template.yml) checks the existing DOCX archive, required XML parts and bibliography file without modifying the upstream template.
 
 [自动检查](.github/workflows/validate-template.yml) 验证 DOCX 文件完整性、XML 结构和参考文献文件，不修改上游模板。
