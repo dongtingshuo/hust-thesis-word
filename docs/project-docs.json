@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "values": {
+    "title": "HUST Thesis Word Template / 华中科技大学硕士论文 Word 模板",
+    "summaryZh": "本仓库是 [liuweifly/hust-thesis-word](https://github.com/liuweifly/hust-thesis-word) 的 fork，保留上游作者制作的华科硕士论文 Word 模板和写作经验。本仓库并非华中科技大学官方模板；原格式来自历史资料，提交前请以最新学校、院系要求为准。",
+    "summaryEn": "This repository is a fork of [liuweifly/hust-thesis-word](https://github.com/liuweifly/hust-thesis-word), preserving the upstream author's Word thesis template and writing guidance. It is not an official or current university template."
+  },
+  "outputs": [
+    {
+      "template": "docs/readme-templates/README.md.in",
+      "output": "README.md"
+    }
+  ]
+}

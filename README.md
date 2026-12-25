@@ -1,5 +1,7 @@
 # HUST Thesis Word Template / 华中科技大学硕士论文 Word 模板
 
+[![Docs](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/docs.yml)
+
 [![Template validation](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml/badge.svg)](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml)
 
 The [validation workflow](.github/workflows/validate-template.yml) checks the existing DOCX archive, required XML parts and bibliography file without modifying the upstream template.
@@ -27,3 +29,5 @@ The default `master` branch does not include the optional Skill. Use the linked 
 上游模板、原始说明及相关文件归其原作者。上游仓库没有明确的开源许可证；fork 本身不意味着取得重新授权。独立 Skill 的许可与第三方材料说明以其仓库为准。
 
 The upstream materials retain their original provenance; this fork does not relicense them. See the independent Skill repository for its own license and third-party notices.
+
+[Documentation source / 文档统一来源](docs/DOCUMENTATION_SOURCE.md)
