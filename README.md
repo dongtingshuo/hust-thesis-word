@@ -1,5 +1,11 @@
 # HUST Thesis Word Template / 华中科技大学硕士论文 Word 模板
 
+[![Template validation](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml/badge.svg)](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml)
+
+The [validation workflow](.github/workflows/validate-template.yml) checks the existing DOCX archive, required XML parts and bibliography file without modifying the upstream template.
+
+[自动检查](.github/workflows/validate-template.yml) 验证 DOCX 文件完整性、XML 结构和参考文献文件，不修改上游模板。
+
 本仓库是 [liuweifly/hust-thesis-word](https://github.com/liuweifly/hust-thesis-word) 的 fork，保留上游作者制作的华科硕士论文 Word 模板和写作经验。本仓库并非华中科技大学官方模板；原格式来自历史资料，提交前请以最新学校、院系要求为准。
 
 This repository is a fork of [liuweifly/hust-thesis-word](https://github.com/liuweifly/hust-thesis-word), preserving the upstream author's Word thesis template and writing guidance. It is not an official or current university template.
