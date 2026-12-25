@@ -1,8 +1,10 @@
 # {{title}}
 
-[![Docs](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/docs.yml/badge.svg)](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/docs.yml)
+[![Docs](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/docs.yml/badge.svg?branch=master)](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/docs.yml)
 
-[![Template validation](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml/badge.svg)](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml)
+[![Template validation](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml/badge.svg?branch=master)](https://github.com/dongtingshuo/hust-thesis-word/actions/workflows/validate-template.yml)
+[![Template DOCX](https://img.shields.io/badge/Template-DOCX-185ABD)](hust-thesis.docx)
+[![Source upstream fork](https://img.shields.io/badge/Source-upstream%20fork-666666)](https://github.com/liuweifly/hust-thesis-word)
 
 The [validation workflow](.github/workflows/validate-template.yml) checks the existing DOCX archive, required XML parts and bibliography file without modifying the upstream template.
 
