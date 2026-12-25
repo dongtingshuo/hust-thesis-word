@@ -1,0 +1,46 @@
+name: Validate Word template
+on:
+  push:
+    branches: [master]
+  pull_request:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: template-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check existing DOCX package without modifying template
+        shell: bash
+        run: |
+          python - <<'PY'
+          from zipfile import ZipFile
+          from xml.etree import ElementTree
+          from pathlib import Path
+
+          required = {'[Content_Types].xml', '_rels/.rels',
+                      'word/document.xml', 'word/styles.xml'}
+          with ZipFile('hust-thesis.docx') as archive:
+              assert archive.testzip() is None, 'Invalid ZIP CRC'
+              missing = required - set(archive.namelist())
+              assert not missing, f'Missing DOCX parts: {sorted(missing)}'
+              for name in archive.namelist():
+                  if name.endswith(('.xml', '.rels')):
+                      ElementTree.fromstring(archive.read(name))
+          assert Path('hust-thesis.nes').is_file(), 'Missing bibliography file'
+          print('Word package structure and XML are valid.')
+          PY
